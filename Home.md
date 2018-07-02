@@ -1,7 +1,8 @@
-Welcome to the frontend wiki!
+Galera, usem o wiki pra fazer anotações. Sabe aquele artigo que te ajudou a solucionar um problema. Coloque o link aqui.
 
 
-add GIT alerts on SLACK
+***
+Como adiconar alertas do GITHUB no SLACK
 
 https://get.slack.help/hc/en-us/articles/232289568-GitHub-for-Slack#github-for-slack--1
 
