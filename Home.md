@@ -1,4 +1,4 @@
-Galera, usem o wiki pra fazer anotações. Sabe aquele artigo que te ajudou a solucionar um problema. Coloque o link aqui.
+Galera, usem o wiki pra fazer anotações. Sabe aquele artigo que te ajudou a solucionar um problema? Coloque o link aqui.
 
 
 ***
