@@ -1,11 +1,13 @@
 Galera, usem o wiki pra fazer anotações. Sabe aquele artigo que te ajudou a solucionar um problema? Coloque o link aqui.
 
 
-***
-Como adiconar alertas do GITHUB no SLACK
+# Como adiconar alertas do GITHUB no SLACK
 
 https://get.slack.help/hc/en-us/articles/232289568-GitHub-for-Slack#github-for-slack--1
 
-
 COMANDO
 /github subscribe SharebookBR/frontend
+
+
+# Como fazer deploy em dev
+xxx
