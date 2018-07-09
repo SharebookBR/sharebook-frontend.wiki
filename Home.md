@@ -10,4 +10,4 @@ COMANDO
 
 
 # Como fazer deploy em dev
-xxx
+- https://github.com/SharebookBR/frontend/wiki/Como-fazer-deploy-em-DEV
