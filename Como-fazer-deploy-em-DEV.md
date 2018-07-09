@@ -19,24 +19,24 @@ Substituir a tag "aspNetCore":
 
 ## 3 - BUILD FRONTEND EM PASTA LOCAL
 
+```bash
 npm run build-dev
 
-depois peque o conteudo dentro da pasta "dist\angular" e copie para
-
+#depois peque o conteudo dentro da pasta "dist\angular" e copie para
 C:\_sharebook-dist\deploy\wwwroot
+```
 	
 
 ## 4 - ZIPAR A PASTA "publish"
 
 
 ## 5 - ENTRAR NO SMARTERASP
-www.smarterasp.net
-raffacabofrio
-( peça a senha pro Raffa lá no Slack )
+- www.smarterasp.net
+- peça a senha pro Raffa lá no Slack
 
 
 ## 6 - SUBIR E DESCOMPACTAR O ZIP USANDO O GERENCIADOR ONLINE.
-pasta: sharebookdev
+- pasta: sharebookdev
 
 
 ## 7 - FAÇA UMA VERIFICAÇÃO SE AS ROTAS ESTÃO FUNCIONANDO.
@@ -47,7 +47,7 @@ pasta: sharebookdev
 - http://dev.sharebook.com.br/swagger
 - http://dev.sharebook.com.br/swagger/v1/swagger.json
 
-- http://dev.sharebook.com.br	
+- http://dev.sharebook.com.br/api/Book/FreightOptions
 
 - http://dev.sharebook.com.br/
 - http://dev.sharebook.com.br/quem-somos
