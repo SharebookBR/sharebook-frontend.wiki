@@ -1,4 +1,4 @@
-O App Veyor é uma ferramenta de CI - Continuos Integration, que facilita o automatização de builds , testes e deploy da nossa aplicação. Para realizar essas tarefas siga esses passos:
+O App Veyor é uma ferramenta de CI - Continuos Integration, que facilita a automatização de builds , testes e deploys da nossa aplicação. Para realizar essas tarefas siga esses passos:
 
 - Caso não tenha conta no https://ci.appveyor.com/ cadastre-se , há login com o github para facilitar.
 - Caso não tenha acesso ao projeto Sherebook-Backend, avise para o Walter Vinicius ou Raffaello na sala do slack #sharebook-ci, que deseja participar do projeto e envie seu e-mail.
