@@ -9,7 +9,7 @@ COMANDO
 /github subscribe SharebookBR/frontend
 
 # Como fazer DEPLOY VIA APPVEYOR em dev
-- todo
+- https://github.com/SharebookBR/frontend/wiki/Como-fazer-DEPLOY-VIA-APPVEYOR-em-dev
 
 # Como fazer DEPLOY MANUAL em dev
 - https://github.com/SharebookBR/frontend/wiki/Como-fazer-deploy-em-DEV
