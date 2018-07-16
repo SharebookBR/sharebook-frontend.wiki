@@ -8,6 +8,8 @@ https://get.slack.help/hc/en-us/articles/232289568-GitHub-for-Slack#github-for-s
 COMANDO
 /github subscribe SharebookBR/frontend
 
+# Como fazer DEPLOY VIA APPVEYOR em dev
+- todo
 
-# Como fazer deploy em dev
+# Como fazer DEPLOY MANUAL em dev
 - https://github.com/SharebookBR/frontend/wiki/Como-fazer-deploy-em-DEV
