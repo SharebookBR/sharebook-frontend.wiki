@@ -1,0 +1,1 @@
+Slack >> Administration >> Manage Apps >> Trello Alerts >> Add Configuration
