@@ -10,7 +10,7 @@ COMANDO
 
 # Como configurar alertas de um Board do Trello para um Canal do Slack
 
-https://github.com/SharebookBR/sharebook-frontend/wiki/Como-configurar-alertas-de-um-Board-do-Trello-para-um-Canal-do-Slack
+- https://github.com/SharebookBR/sharebook-frontend/wiki/Como-configurar-alertas-de-um-Board-do-Trello-para-um-Canal-do-Slack
 
 # Como fazer DEPLOY VIA APPVEYOR em dev
 - https://github.com/SharebookBR/frontend/wiki/Como-fazer-DEPLOY-VIA-APPVEYOR-em-dev
