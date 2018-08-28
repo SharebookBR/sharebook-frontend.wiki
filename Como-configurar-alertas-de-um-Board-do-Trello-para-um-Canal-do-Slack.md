@@ -1,0 +1,1 @@
+[Integrando Board do Trello com Slack](https://docs.google.com/document/d/1puZySQAsWZgcLmQ2IGY3rCXKuqSXn-bWsWa5kJmIGbU/edit?usp=sharing)
