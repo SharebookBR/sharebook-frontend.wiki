@@ -1,0 +1,1 @@
+[Integrando GitScrum com Slack](https://drive.google.com/open?id=1juclPkKCXqcGAbk9bralOClkMjgQZNnumqLanx5774A)
