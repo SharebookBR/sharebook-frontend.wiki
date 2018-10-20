@@ -21,3 +21,6 @@ COMANDO
 
 # Como fazer DEPLOY MANUAL em dev
 - https://github.com/SharebookBR/frontend/wiki/Como-fazer-deploy-em-DEV
+
+# Como criar uma BRANCH de um PR localmente para testar
+- https://github.com/SharebookBR/sharebook-frontend/wiki/Como-criar-uma-BRANCH-de-um-PR-localmente-para-testar
